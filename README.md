@@ -1,4 +1,6 @@
 # Proyecto de Visión por Computadora
+Trabajo Práctico Final de la materia Redes Neuronales.
+
 Tareas realizadas:
 - **Dataset**: construcción de dataset propio recolectando imágenes y etiquetándolas en Roboflow.
 - **Fine-Tuning**: entrenamiento de modelo YOLO Nano.
