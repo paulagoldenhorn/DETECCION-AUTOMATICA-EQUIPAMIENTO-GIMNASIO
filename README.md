@@ -12,10 +12,14 @@ El trabajo aborda la construcción de un dataset desde cero, recolectando y etiq
 - Paula Goldenhorn
 
 ## Objetivos
-- Correcto etiquetado de las imágenes
-- Optimización de los hiperparámetros de entrenamiento
-- Análisis de métricas 
-- Integración del procesamiento de tres modelos en un único resultado: un video donde se observe la segmentación de objetos conocidos por modelos YOLO (dataset COCO), estimación de pose de las personas detectadas, detección de las clases personalizadas y un reporte en tiempo real de la cantidad de objetos detectados por clase.
+- Correcto etiquetado de las imágenes.
+- Optimización de los hiperparámetros de entrenamiento.
+- Análisis de métricas.
+- Integración del procesamiento de tres modelos en un único video donde se observe: 
+  - Segmentación de objetos conocidos por modelos YOLO (dataset COCO).
+  - Estimación de pose de las personas detectadas.
+  - Detección de las clases personalizadas.
+  - Reporte en tiempo real de la cantidad de objetos detectados por clase.
 
 ## Tareas realizadas
 - **Dataset**: construcción de dataset propio recolectando imágenes y etiquetándolas en Roboflow.
