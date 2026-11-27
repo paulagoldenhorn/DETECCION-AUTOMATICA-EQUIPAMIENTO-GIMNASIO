@@ -1,6 +1,8 @@
 # Detección Automática de Equipamiento de Gimnasio
 
-**Trabajo Práctico Final de Visión por Computadora de la materia Redes Neuronales.**
+**Trabajo Práctico Final de Visión por Computadora, desarrollado en la materia Redes Neuronales.**
+
+El trabajo aborda la construcción de un dataset desde cero, recolectando y etiquetando manualmente imágenes de elementos de gimnasio para reentrenar un modelo YOLO Nano de manera que aprenda a detectar tres clases personalizadas: barra, disco y mancuerna.
 
 ## Integrantes
 - Juan Ignacio Pintarelli
@@ -10,8 +12,10 @@
 - Paula Goldenhorn
 
 ## Objetivos
-El trabajo aborda la construcción de un dataset desde cero, recolectando y etiquetando manualmente imágenes de elementos de gimnasio para reentrenar un modelo YOLO Nano de manera que aprenda a detectar tres clases personalizadas: barra, disco y mancuerna.
-Los objetivos fueron el correcto etiquetado de las imágenes, la optimización de los hiperparámetros de entrenamiento, el análisis de métricas y la integración del procesamiento de tres modelos en un único resultado: un video donde se observe la **segmentación** de objetos conocidos por modelos YOLO (dataset COCO), **estimación de pose** de las personas detectadas, **detección** de las clases personalizadas y un reporte en tiempo real de la cantidad de objetos detectados por clase.
+- Correcto etiquetado de las imágenes
+- Optimización de los hiperparámetros de entrenamiento
+- Análisis de métricas 
+- Integración del procesamiento de tres modelos en un único resultado: un video donde se observe la segmentación de objetos conocidos por modelos YOLO (dataset COCO), estimación de pose de las personas detectadas, detección de las clases personalizadas y un reporte en tiempo real de la cantidad de objetos detectados por clase.
 
 ## Tareas realizadas
 - **Dataset**: construcción de dataset propio recolectando imágenes y etiquetándolas en Roboflow.
