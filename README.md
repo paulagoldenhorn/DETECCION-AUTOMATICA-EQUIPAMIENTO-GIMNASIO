@@ -11,6 +11,15 @@ El trabajo aborda la construcción de un dataset desde cero, recolectando y etiq
 - Santiago Minnaar Vizzotto
 - Paula Goldenhorn
 
+## Estructura del repositorio
+```
+├── DETECCION ELEMENTOS GIMNASIO - YOLO Finetuning.ipynb       # Notebook principal (pipeline entrenamiento)
+├── DETECCION ELEMENTOS GIMNASIO - YOLO Inferencia.ipynb       # Notebook de inferencia
+├── DETECCION ELEMENTOS GIMNASIO - Presentacion.pdf            # Presentación del trabajo
+├── DETECCION ELEMENTOS GIMNASIO - Informe.pdf                 # Informe del trabajo
+├── Inferencia - Videos/                                       # Directorio de videos resultantes de la inferencia     
+```
+
 ## Objetivos
 - Correcto etiquetado de las imágenes.
 - Optimización de los hiperparámetros de entrenamiento.
