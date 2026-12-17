@@ -17,6 +17,7 @@ El trabajo aborda la construcción de un dataset desde cero, recolectando y etiq
 ├── Inferencia.ipynb       # Notebook de inferencia
 ├── Informe.pdf            # Informe del trabajo
 ├── Presentacion.pdf       # Presentación del trabajo
+├── bestV27.pt             # Pesos del mejor modelo entrenado
 └── Inferencia - Videos/   # Videos resultantes de la inferencia     
 ```
 
