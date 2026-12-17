@@ -17,7 +17,7 @@ El trabajo aborda la construcción de un dataset desde cero, recolectando y etiq
 ├── Inferencia.ipynb       # Notebook de inferencia
 ├── Informe.pdf            # Informe del trabajo
 ├── Presentacion.pdf       # Presentación del trabajo
-├── Inferencia - Videos/   # Videos resultantes de la inferencia     
+└── Inferencia - Videos/   # Videos resultantes de la inferencia     
 ```
 
 ## Objetivos
