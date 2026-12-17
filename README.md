@@ -13,11 +13,11 @@ El trabajo aborda la construcción de un dataset desde cero, recolectando y etiq
 
 ## Estructura del repositorio
 ```
-├── DETECCION ELEMENTOS GIMNASIO - YOLO Finetuning.ipynb       # Notebook principal (pipeline entrenamiento)
-├── DETECCION ELEMENTOS GIMNASIO - YOLO Inferencia.ipynb       # Notebook de inferencia
-├── DETECCION ELEMENTOS GIMNASIO - Presentacion.pdf            # Presentación del trabajo
-├── DETECCION ELEMENTOS GIMNASIO - Informe.pdf                 # Informe del trabajo
-├── Inferencia - Videos/                                       # Directorio de videos resultantes de la inferencia     
+├── Fine_Tuning.ipynb      # Notebook de entrenamiento
+├── Inferencia.ipynb       # Notebook de inferencia
+├── Informe.pdf            # Informe del trabajo
+├── Presentacion.pdf       # Presentación del trabajo
+├── Inferencia - Videos/   # Videos resultantes de la inferencia     
 ```
 
 ## Objetivos
