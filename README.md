@@ -18,7 +18,7 @@ El trabajo aborda la construcción de un dataset desde cero, recolectando y etiq
 ├── Informe.pdf            # Informe del trabajo
 ├── Presentacion.pdf       # Presentación del trabajo
 ├── bestV27.pt             # Pesos del mejor modelo entrenado
-└── Inferencia - Videos/   # Videos resultantes de la inferencia     
+└── videos/                # Videos originales y procesados en la inferencia     
 ```
 
 ## Objetivos
