@@ -1,4 +1,4 @@
-# Detección Automática de Equipamiento de Gimnasio
+# Detección, Segmentación y Estimación de Pose en Entornos de Gimnasio
 
 **Trabajo Práctico Final de Visión por Computadora, desarrollado en la materia Redes Neuronales.**
 
